@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "70636780604",
+    "project_id": "flutter-bloc-clean-arch-app",
+    "storage_bucket": "flutter-bloc-clean-arch-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70636780604:android:b58f6288b1a4471c8f5739",
+        "android_client_info": {
+          "package_name": "com.example.flutter_firebase_bloc_clean_architecutre_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE46Cnu3unjSNW3y3VoVu2BiSRncfCqEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
